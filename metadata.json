@@ -1,0 +1,6 @@
+{
+  "name": "Intelligent Quiz Generator",
+  "description": "PS-02: Intelligent Quiz Generator from Any Document, PDF, or URL with automated text extraction, Gemini LLM quiz generation, manual Fisher-Yates shuffle, interactive test execution, and comprehensive performance analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
